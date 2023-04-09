@@ -4,15 +4,15 @@
 
 - [Introduction](#introduction)
 - [Tasks](#tasks)
-- [Technical choices (pros & cons)](/lapsus-ord/polynotes/wiki/1.-Technical-choices#technical-choices)
+- [Technical choices (pros & cons)](/lapsus-ord/polynotes/wiki/1.-Technical-choices)
   - [Frontend](/lapsus-ord/polynotes/wiki/1.-Technical-choices)
   - [Backend](/lapsus-ord/polynotes/wiki/1.-Technical-choices)
-- [Architectural design](#)
-  - [Frontend](#)
-  - [Backend](#)
-  - [Database](#)
-  - [CI/CD](#)
-- [Post mortem](#)
+- [Architectural design](/lapsus-ord/polynotes/wiki/2.-Architectural-design)
+  - [Frontend](/lapsus-ord/polynotes/wiki/2.-Architectural-design#frontend)
+  - [Backend](/lapsus-ord/polynotes/wiki/2.-Architectural-design#backend)
+  - [Database](/lapsus-ord/polynotes/wiki/2.-Architectural-design#database)
+  - [CI/CD](/lapsus-ord/polynotes/wiki/2.-Architectural-design#cicd)
+- [Post mortem](/lapsus-ord/polynotes/wiki/3.-Post-mortem)
 
 ## Introduction
 
