@@ -39,7 +39,7 @@ called _Database_. The database can be turned into Kanban tables, calendars, TOD
 
 - [x] Pages
 - [ ] Sub-pages
-- Editor
+- [ ] Editor
   - [x] Rich text & markdown features
   - [x] Basic blocks (paragraphs, headers, lists)
   - [ ] Image block (by url)
