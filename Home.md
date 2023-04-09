@@ -2,8 +2,11 @@
 
 ## Table of content
 
-- [Introduction](#)
-- [Tech choices (pros/cons)](#)
+- [Introduction](#introduction)
+- [Tasks](#tasks)
+- [Technical choices (pros & cons)](https://github.com/lapsus-ord/polynotes/wiki/Technical-choices#technical-choices)
+  - [Frontend](https://github.com/lapsus-ord/polynotes/wiki/Technical-choices#frontend)
+  - [Backend](https://github.com/lapsus-ord/polynotes/wiki/Technical-choices#backend)
 - [Architectural design](#)
   - [Frontend](#)
   - [Backend](#)
