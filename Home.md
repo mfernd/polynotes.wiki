@@ -4,9 +4,9 @@
 
 - [Introduction](#introduction)
 - [Tasks](#tasks)
-- [Technical choices (pros & cons)](https://github.com/lapsus-ord/polynotes/wiki/Technical-choices#technical-choices)
-  - [Frontend](https://github.com/lapsus-ord/polynotes/wiki/Technical-choices#frontend)
-  - [Backend](https://github.com/lapsus-ord/polynotes/wiki/Technical-choices#backend)
+- [Technical choices (pros & cons)](/lapsus-ord/polynotes/wiki/1.-Technical-choices#technical-choices)
+  - [Frontend](/lapsus-ord/polynotes/wiki/1.-Technical-choices)
+  - [Backend](/lapsus-ord/polynotes/wiki/1.-Technical-choices)
 - [Architectural design](#)
   - [Frontend](#)
   - [Backend](#)
