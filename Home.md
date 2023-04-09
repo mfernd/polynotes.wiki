@@ -1,6 +1,6 @@
 **Technical Architecture Document**
 
-## Table of content
+# Table of content
 
 - [Introduction](#introduction)
 - [Tasks](#tasks)
