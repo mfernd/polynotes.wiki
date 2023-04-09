@@ -1,4 +1,4 @@
-# Technical Architecture Document
+**Technical Architecture Document**
 
 ## Table of content
 
