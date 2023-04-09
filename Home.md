@@ -14,7 +14,7 @@
   - [CI/CD](/lapsus-ord/polynotes/wiki/2.-Architectural-design#cicd)
 - [Post mortem](/lapsus-ord/polynotes/wiki/3.-Post-mortem)
 
-## Introduction
+# Introduction
 
 This project is the first iteration of our main school project named **Polynotes**.
 The goal of this first iteration, in addition to doing this project alone in 2 months, was to 
@@ -25,7 +25,7 @@ to collaborate on _Pages_ that contains multiple type of blocks (like paragraph,
 We can also create sub-pages, send shareable links (with permissions) and synchronize data between pages with a component
 called _Database_. The database can be turned into Kanban tables, calendars, TODO-list... Of course, the page editor needs to be compliant with all markdown features.
 
-## Tasks
+# Tasks
 
 - [x] Manifesto & CGU page
 - [x] JWT Authentication
